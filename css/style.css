@@ -1,0 +1,223 @@
+body {
+    font-family: Work Sans, serif;
+}
+.font-normal {
+    font-weight: 400;
+}
+.font-bold {
+    font-weight: 700;
+}
+.text-white {
+    color: #fff;
+}
+.text-green-400 {
+    color: #00ad6a;
+}
+.text-gray-600 {
+    color: #83858a;
+}
+.text-gray-700 {
+    color: #464951;
+}
+.text-gray-800 {
+    color: #080c16;
+}
+.bg-green-100 {
+    background-color: #eafaf1;
+}
+.bg-white-100 {
+    background-color: #fcfcfc;
+}
+.bg-gray-800 {
+    background-color: #080c16;
+}
+.text-xs {
+    font-size:.75rem;
+}
+.text-sm {
+    font-size: .825rem;
+}
+.text-lg {
+    font-size: 1.125rem;
+}
+.text-xl {
+    font-size: 1.25rem;
+}
+.text-2xl {
+    font-size: 1.5rem;
+}
+.text-3xl {
+    font-size: 2.25rem;
+}
+.text-4xl {
+    font-size: 3rem;
+}
+
+header .navbar-nav .nav-link {
+    color: #00ad6a;
+    font-weight: 700;
+    margin-right: 2.5rem;
+}
+header .navbar-nav .nav-link.active {
+    color: #062c27;
+}
+
+.my-button {
+    position: relative;
+    display: inline-block;
+    padding: .25rem 1rem;
+    font-weight: 700;
+    font-size: 1.125rem;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    border:2px solid #00ad6a;
+    color: #00ad6a;
+}
+
+.my-button:hover:before {
+    display: block;
+}
+
+.my-button:before {
+    display: none;
+    content: "";
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    bottom: -2px;
+    left: -2px;
+    background-color: transparent;
+    -webkit-transform: translate3d(-5px, 5px, -1px);
+    transform: translate3d(-5px, 5px, -1px);
+    -webkit-transform-style: preserve-3d;
+    transform-style: preserve-3d;
+}
+
+.my-button:hover {
+    color: #00ad6a;
+    box-shadow: -5px 5px #00ad6a;
+    transform: translate3d(5px, -5px, 0);
+}
+
+@media (max-width: 992px) {
+    header .navbar {
+        background-color: #fff;
+        border: 0 solid #d6dae5;
+        border-bottom-width: 1px;
+    }
+}
+
+h1 {
+    font-size: 3.75rem;
+    line-height: 1;
+    font-weight: 700;
+}
+
+.card {
+    border: none;
+    background-color: transparent;
+}
+
+.my-card-1 {
+    position: relative;
+    background-color: #fff;
+    border: 1px solid #00ad6a;
+    border-radius: 8px 8px 0 0;
+}
+.my-card-1 .card-header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    font-weight: 700;
+    color: #fff;
+    background-color: #00ad6a;
+    text-align: center;
+    font-size: .75rem;
+    padding: .2rem;
+}
+.my-card-2 {
+    background-color: #fff;
+    border: 1px solid #d6dae5;
+    border-radius: 0;
+}
+
+.my-button-2 {
+    padding: 1rem 2rem;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+    transition: all .05s ease-in-out;
+    background-color: #1fe374;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.my-button-2:hover {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    color: #000;
+}
+
+.ui-check li {
+    list-style: none;
+    position: relative;
+    padding-top: .5rem;
+    padding-bottom: .5rem;
+}
+.ui-check li:before {
+    content: "";
+    position: absolute;
+    left: -14px;
+    top: 14px;
+    width: 12px;
+    height: 12px;
+    background-image: url(../images/icon-check-bullet.svg);
+    background-repeat: no-repeat;
+}
+
+.py-6 {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+.border-top {
+    border-top: 1px solid #d6dae5;
+}
+
+footer .my-button {
+    background-image: linear-gradient(90deg,#00ad6a,#23ea76);
+    color: #062c27;
+    padding: 1rem 2rem;
+}
+footer .my-button:hover {
+    color: #062c27;
+    box-shadow: -5px 5px #464951;
+}
+
+footer .nav-item a {
+    text-decoration: none;
+    color: #1fe374;
+}
+footer .nav-item a:hover {
+    color: #fff;
+}
+footer .foot-note a {
+    color: #83858a;
+}
+footer .foot-note a:hover {
+    color: #fff;
+}
+
+.bg-green-gradient {
+    background-image: linear-gradient(90deg,#00ad6a,#23ea76);
+}
+.big-trial a {
+    color: #fff;
+}
+.big-trial a:hover {
+    color: #080c16;
+}
+
+
+
+
